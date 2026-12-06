@@ -1,5 +1,5 @@
 {
-  "baseUrl": "./books",
+  "baseUrl": ".",
   "format": "fb2",
   "groupByUniverse": true,
   "books": {}
